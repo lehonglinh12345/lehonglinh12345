@@ -40,7 +40,7 @@ Sinh viên **Kỹ thuật phần mềm – CTUET (2022–2027)**. Từng làm C�
 | [Gánh Yêu Thương](https://gyt123.free.nf/) | Phụ trách kỹ thuật & phát triển chính; WordPress, WooCommerce, PHP, MySQL, SePay API |
 | [Website quản lý vật tư nông nghiệp](https://linh123.free.nf/) | Backend, cơ sở dữ liệu và triển khai; PHP thuần, MySQL, JavaScript |
 
-**Học vấn:** GPA tích lũy 7.45/10 · Học bổng Giỏi các học kỳ 2025–2026.
+**Học vấn:** GPA tích lũy 7.5/10 · Học bổng Giỏi các học kỳ 2025–2026.
 
 ## English
 
